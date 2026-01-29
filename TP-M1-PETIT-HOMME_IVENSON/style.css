@@ -1,0 +1,67 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+h1, h2, h3 {
+    color: #0A47A3;
+    font-weight: 600;
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* Hero Section Customisée (Prezantasyon) */
+.hero-bg {
+    background: linear-gradient(135deg, #0A47A3 0%, #0056b3 100%);
+    color: white;
+    padding: 100px 0;
+    margin-bottom: 30px;
+}
+
+.hero-bg h1 {
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-bg .lead {
+    font-size: 1.5rem;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+    background-color: #0A47A3;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #083a85;
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: #212529;
+    padding: 40px 0;
+    margin-top: 0;
+}
